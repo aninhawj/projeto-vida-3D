@@ -1,11 +1,11 @@
   @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;700&display=swap');
 
 :root {
-    --cor-de-fundo: #5268ce;
-    --verde: #c157ff;
+    --cor-de-fundo: #66abe2;
+    --verde: #db76bd;
     --branco: #FFFFFF;
     --botao-ativo: #3A375E;
-    --botao-inativo: rgba(58, 55, 94, 0.5);
+    --botao-inativo: rgba(82, 76, 146, 0.5);
     --texto-fundo: rgba(58, 55, 94, 0.3);
 }
 
@@ -58,4 +58,20 @@ body {
 
 .botoes {
     display: block;
+}
+
+@media screen and (min-width: 768px){
+ .botoes{
+    display:flex
+ }
+ .botao:last-child{
+    border-radius:0 40px 0 0;
+ }
+ .botao:first-child{
+    border-radius: 40px 0 0 0;
+ }
+ .ativo {
+    background-color: var(--botao-ativo);
+border-bottom: 4px solid var(--verde);
+}
 }
